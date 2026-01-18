@@ -32,7 +32,7 @@ void createKeyboard(const std::vector<std::vector<std::string>>& buttonLayout, T
 }
 
 int main() {
-    TgBot::Bot bot("8491854633:AAG1D0Z3Ktxe7qyaDmGC2DhTm4VI3yKkUZs");
+    TgBot::Bot bot("");
 
     TgBot::ReplyKeyboardMarkup::Ptr keyboard(new TgBot::ReplyKeyboardMarkup);
     createKeyboard({
